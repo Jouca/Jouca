@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#65](https://github.com/Jouca/IDFM_GTFS-RT/pull/65) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
-2. 🎉 Merged PR [#68](https://github.com/Jouca/IDFM_GTFS-RT/pull/68) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
-3. 🎉 Merged PR [#67](https://github.com/Jouca/IDFM_GTFS-RT/pull/67) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
-4. 🎉 Merged PR [#69](https://github.com/Jouca/IDFM_GTFS-RT/pull/69) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
-5. 🎉 Merged PR [#70](https://github.com/Jouca/IDFM_GTFS-RT/pull/70) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+1. 🎉 Merged PR [#26](https://github.com/HexaTransit/Assets/pull/26) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+2. 🎉 Merged PR [#65](https://github.com/Jouca/IDFM_GTFS-RT/pull/65) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+3. 🎉 Merged PR [#68](https://github.com/Jouca/IDFM_GTFS-RT/pull/68) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+4. 🎉 Merged PR [#67](https://github.com/Jouca/IDFM_GTFS-RT/pull/67) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+5. 🎉 Merged PR [#69](https://github.com/Jouca/IDFM_GTFS-RT/pull/69) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
   <!--END_SECTION:activity-->
 </details>
