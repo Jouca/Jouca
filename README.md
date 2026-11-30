@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/HexaTransit/translations/pull/3) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-2. 💪 Opened PR [#3](https://github.com/HexaTransit/translations/pull/3) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-3. 🎉 Merged PR [#2](https://github.com/HexaTransit/translations/pull/2) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-4. 💪 Opened PR [#2](https://github.com/HexaTransit/translations/pull/2) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-5. 🎉 Merged PR [#1](https://github.com/HexaTransit/translations/pull/1) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+1. ℹ️ Reopened PR [#27](https://github.com/HexaTransit/Assets/pull/27) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+2. ❌ Closed PR [#27](https://github.com/HexaTransit/Assets/pull/27) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+3. ❌ Closed PR [#30](https://github.com/HexaTransit/Assets/pull/30) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+4. 🗣 Commented on [#30](https://github.com/HexaTransit/Assets/pull/30#issuecomment-7278880152) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+5. 💪 Opened PR [#30](https://github.com/HexaTransit/Assets/pull/30) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
   <!--END_SECTION:activity-->
 </details>
