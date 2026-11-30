@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/HexaTransit/translations/pull/2) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-2. 🎉 Merged PR [#1](https://github.com/HexaTransit/translations/pull/1) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-3. 💪 Opened PR [#1](https://github.com/HexaTransit/translations/pull/1) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-4. 🎉 Merged PR [#26](https://github.com/HexaTransit/Assets/pull/26) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
-5. 🎉 Merged PR [#65](https://github.com/Jouca/IDFM_GTFS-RT/pull/65) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+1. 🎉 Merged PR [#3](https://github.com/HexaTransit/translations/pull/3) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+2. 💪 Opened PR [#3](https://github.com/HexaTransit/translations/pull/3) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+3. 🎉 Merged PR [#2](https://github.com/HexaTransit/translations/pull/2) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+4. 💪 Opened PR [#2](https://github.com/HexaTransit/translations/pull/2) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+5. 🎉 Merged PR [#1](https://github.com/HexaTransit/translations/pull/1) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
   <!--END_SECTION:activity-->
 </details>
