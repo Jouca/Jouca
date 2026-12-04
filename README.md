@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.7.0-beta.1](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.1) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
-2. 🚀 Published release [v1.6.0](https://github.com/Jouca/BadgesAPI/releases/tag/v1.6.0) in [Jouca/BadgesAPI](https://github.com/Jouca/BadgesAPI)
-3. 🎉 Merged PR [#7](https://github.com/HexaTransit/translations/pull/7) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-4. 💪 Opened PR [#7](https://github.com/HexaTransit/translations/pull/7) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-5. 🎉 Merged PR [#6](https://github.com/HexaTransit/translations/pull/6) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+1. 🎉 Merged PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+2. 💪 Opened PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+3. 🎉 Merged PR [#53](https://github.com/HexaTransit/Assets/pull/53) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+4. 💪 Opened PR [#53](https://github.com/HexaTransit/Assets/pull/53) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+5. 🚀 Published release [v1.7.0-beta.1](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.1) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
   <!--END_SECTION:activity-->
 </details>
