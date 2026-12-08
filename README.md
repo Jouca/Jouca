@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
-2. 💪 Opened PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
-3. 🎉 Merged PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-4. 💪 Opened PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-5. 🎉 Merged PR [#53](https://github.com/HexaTransit/Assets/pull/53) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+1. 🗣 Commented on [#2745](https://github.com/public-transport/transitous/issues/2745#issuecomment-7507654231) in [public-transport/transitous](https://github.com/public-transport/transitous)
+2. 🎉 Merged PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+3. 💪 Opened PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
+4. 🎉 Merged PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+5. 💪 Opened PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
   <!--END_SECTION:activity-->
 </details>
