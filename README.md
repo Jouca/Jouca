@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2745](https://github.com/public-transport/transitous/issues/2745#issuecomment-7507654231) in [public-transport/transitous](https://github.com/public-transport/transitous)
-2. 🎉 Merged PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
-3. 💪 Opened PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
-4. 🎉 Merged PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
-5. 💪 Opened PR [#8](https://github.com/HexaTransit/translations/pull/8) in [HexaTransit/translations](https://github.com/HexaTransit/translations)
+1. ℹ️ Labeled issue [#74](https://github.com/Jouca/IDFM_GTFS-RT/issues/74) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+2. ℹ️ Labeled issue [#74](https://github.com/Jouca/IDFM_GTFS-RT/issues/74) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+3. 🗣 Commented on [#74](https://github.com/Jouca/IDFM_GTFS-RT/issues/74#issuecomment-7610177241) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+4. 🗣 Commented on [#2745](https://github.com/public-transport/transitous/issues/2745#issuecomment-7507654231) in [public-transport/transitous](https://github.com/public-transport/transitous)
+5. 🎉 Merged PR [#54](https://github.com/HexaTransit/Assets/pull/54) in [HexaTransit/Assets](https://github.com/HexaTransit/Assets)
   <!--END_SECTION:activity-->
 </details>
