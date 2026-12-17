@@ -171,10 +171,10 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 
   <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.7.0-beta.3](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.3) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
-2. 🔒 Closed issue [#77](https://github.com/Jouca/GDUtils-Geode/issues/77) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
-3. 🗣 Commented on [#78](https://github.com/Jouca/GDUtils-Geode/pull/78#issuecomment-7801471761) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
-4. ℹ️ Labeled issue [#74](https://github.com/Jouca/IDFM_GTFS-RT/issues/74) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
-5. ℹ️ Labeled issue [#74](https://github.com/Jouca/IDFM_GTFS-RT/issues/74) in [Jouca/IDFM_GTFS-RT](https://github.com/Jouca/IDFM_GTFS-RT)
+1. 🗣 Commented on [#79](https://github.com/Jouca/GDUtils-Geode/issues/79#issuecomment-7815475715) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
+2. 🔒 Closed issue [#79](https://github.com/Jouca/GDUtils-Geode/issues/79) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
+3. 🚀 Published release [v1.7.0-beta.5](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.5) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
+4. 🚀 Published release [v1.7.0-beta.4](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.4) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
+5. 🚀 Published release [v1.7.0-beta.3](https://github.com/Jouca/GDUtils-Geode/releases/tag/v1.7.0-beta.3) in [Jouca/GDUtils-Geode](https://github.com/Jouca/GDUtils-Geode)
   <!--END_SECTION:activity-->
 </details>
